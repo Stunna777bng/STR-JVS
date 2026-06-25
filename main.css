@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2rem;
+  background-color: #e9e9e9;
+  color: #333;
+  transition:
+    color 0.6s ease-in,
+    background-color 0.3s ease-out;
+}
+body button#lite {
+  display: none;
+}
+main {
+  display: flex;
+  flex-direction: column-reverse;
+  height: 100vh;
+}
+
+main h1 {
+  margin: 0;
+  flex-grow: 1;
+  display: grid;
+  place-content: center;
+}
+main nav {
+  padding: 1rem;
+  border-bottom: #121212 solid 1px;
+  text-align: right;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #e9e9e9;
+}
+main button {
+  background: none;
+  border: none;
+}
+body button#lite {
+  display: none;
+}
+body.dark-mode button#dark {
+  display: none;
+}
+body.dark-mode button#lite {
+  display: inline;
+}
